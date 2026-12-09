@@ -1,0 +1,20 @@
+{
+  "symbol": "RELIANCE",
+  "from": "2024-01-01",
+  "to": "2026-12-09",
+  "count": 2,
+  "actions": [
+    {
+      "exDate": "2024-10-28",
+      "actionType": "BONUS",
+      "purpose": "Bonus 1:1",
+      "adjustmentFactor": 0.5
+    },
+    {
+      "exDate": "2026-06-05",
+      "actionType": "DIVIDEND",
+      "purpose": "Dividend - Rs 6 Per Share",
+      "adjustmentFactor": 1.0
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "segment": "NIFTY",
+  "gainersUpdatedAt": "2026-12-09T05:53:16.562588686Z",
+  "losersUpdatedAt": "2026-12-09T05:53:17.074632694Z",
+  "gainers": [
+    {
+      "symbol": "ETERNAL",
+      "series": "EQ",
+      "ltp": 402.05,
+      "prev_price": 379.4,
+      "net_price": 5.97,
+      "perChange": 5.97,
+      "trade_quantity": "391.43 L",
+      "turnover": "1,553.83 Cr"
+    }
+  ],
+  "losers": [
+    {
+      "symbol": "SBILIFE",
+      "series": "EQ",
+      "ltp": 1784.1,
+      "prev_price": 1821,
+      "net_price": -2.03,
+      "perChange": -2.03,
+      "trade_quantity": "5.76 L",
+      "turnover": "103.19 Cr"
+    }
+  ]
+}

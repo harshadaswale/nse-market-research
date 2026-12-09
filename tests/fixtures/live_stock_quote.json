@@ -1,0 +1,22 @@
+{
+  "updatedAt": "2026-12-09T05:53:26.771671676Z",
+  "stock": {
+    "type": "CM",
+    "symbol": "RELIANCE",
+    "series": "EQ",
+    "openPrice": 1322.1,
+    "highPrice": 1326.4,
+    "lowPrice": 1309.7,
+    "preClosePrice": 1327.1,
+    "lastTradedPrice": 1313.7,
+    "indicativeClosePrice": 0.0,
+    "change": -13.4,
+    "perChange": -1.01,
+    "volume": 4711735,
+    "value": 620.71454543,
+    "fiftyTwoWeekHigh": 1611.8,
+    "fiftyTwoWeekLow": 1152.2,
+    "perChange30d": -0.81,
+    "latestTimestamp": "2026-12-09 11:23:26"
+  }
+}

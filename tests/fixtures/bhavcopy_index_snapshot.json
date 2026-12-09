@@ -1,0 +1,38 @@
+{
+  "date": "2026-12-08",
+  "requested_date": "2026-12-09",
+  "total_indices": 153,
+  "count": 2,
+  "indices": [
+    {
+      "indexName": "Nifty 50",
+      "open": 25885.15,
+      "high": 26142.05,
+      "low": 25873.95,
+      "close": 25935.35,
+      "pointsChange": 14.15,
+      "pctChange": 0.05,
+      "volume": 358568264,
+      "turnoverCr": 35722.1,
+      "pe": 21.13,
+      "pb": 3.18,
+      "divYield": 1.32,
+      "date": "2026-12-08"
+    },
+    {
+      "indexName": "Nifty 500",
+      "open": 24225.65,
+      "high": 24420.9,
+      "low": 24218.75,
+      "close": 24287.6,
+      "pointsChange": 50.7,
+      "pctChange": 0.21,
+      "volume": 3191371998,
+      "turnoverCr": 116741.04,
+      "pe": 22.69,
+      "pb": 3.4,
+      "divYield": 1.17,
+      "date": "2026-12-08"
+    }
+  ]
+}

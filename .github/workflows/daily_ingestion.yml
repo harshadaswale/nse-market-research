@@ -1,0 +1,43 @@
+name: Daily NSE EOD Ingestion
+
+on:
+  schedule:
+    # 13:00 UTC = 18:30 IST (Mon-Fri, after NSE EOD Bhavcopy publication)
+    - cron: "0 13 * * 1-5"
+  workflow_dispatch:
+    inputs:
+      symbols:
+        description: "Comma-separated NSE symbols"
+        required: false
+        default: "RELIANCE,TCS,INFY,HDFCBANK,ICICIBANK"
+      months:
+        description: "Months of history to fetch"
+        required: false
+        default: "1"
+
+jobs:
+  ingest:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - name: Install dependencies
+        run: pip install -e .
+      - name: Apply Alembic migrations
+        env:
+          DATABASE_URL: ${{ secrets.DATABASE_URL }}
+        run: alembic upgrade head
+      - name: Run daily NSE ingestion
+        env:
+          DATABASE_URL: ${{ secrets.DATABASE_URL }}
+          LOG_FORMAT: json
+        run: >-
+          python scripts/run_ingestion.py
+          --symbols "${{ github.event.inputs.symbols || 'RELIANCE,TCS,INFY,HDFCBANK,ICICIBANK' }}"
+          --months "${{ github.event.inputs.months || '1' }}"
+      - name: Run post-ingestion integrity audit
+        env:
+          DATABASE_URL: ${{ secrets.DATABASE_URL }}
+        run: python scripts/check_integrity.py

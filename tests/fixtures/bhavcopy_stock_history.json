@@ -1,0 +1,71 @@
+{
+  "symbol": "RELIANCE",
+  "from_date": "2026-12-04",
+  "to_date": "2026-12-08",
+  "trading_days": 3,
+  "source": "in-memory-cache",
+  "query_ms": 0,
+  "summary": {
+    "first_close": 1341.6,
+    "return_pct": -1.08,
+    "period_low": 1319.3,
+    "period_high": 1348.8,
+    "avg_daily_vol": 19432926,
+    "last_close": 1327.1
+  },
+  "data": [
+    {
+      "symbol": "RELIANCE",
+      "series": "EQ",
+      "ltp": 1341.6,
+      "open": 1335.5,
+      "high": 1346.7,
+      "low": 1322.6,
+      "close": 1341.6,
+      "prevClose": 1335.7,
+      "volume": 16641669,
+      "totalTradedValue": 22227430564.7,
+      "ch52WeekHigh": 0.0,
+      "ch52WeekLow": 0.0,
+      "mktType": "N",
+      "deliveryQty": 0,
+      "date": "2026-12-04"
+    },
+    {
+      "symbol": "RELIANCE",
+      "series": "EQ",
+      "ltp": 1339.0,
+      "open": 1337.2,
+      "high": 1348.8,
+      "low": 1319.3,
+      "close": 1339.0,
+      "prevClose": 1341.6,
+      "volume": 18515939,
+      "totalTradedValue": 24684757720.0,
+      "ch52WeekHigh": 0.0,
+      "ch52WeekLow": 0.0,
+      "mktType": "N",
+      "deliveryQty": 0,
+      "date": "2026-12-07"
+    },
+    {
+      "symbol": "RELIANCE",
+      "series": "EQ",
+      "ltp": 1327.1,
+      "open": 1329.9,
+      "high": 1341.5,
+      "low": 1321.0,
+      "close": 1327.1,
+      "prevClose": 1339.0,
+      "volume": 23141171,
+      "totalTradedValue": 30783647368.1,
+      "ch52WeekHigh": 0.0,
+      "ch52WeekLow": 0.0,
+      "mktType": "N",
+      "deliveryQty": 0,
+      "date": "2026-12-08"
+    }
+  ],
+  "chunk_months": 1,
+  "next_end_date": "2026-12-03"
+}

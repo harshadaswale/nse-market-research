@@ -1,0 +1,35 @@
+{
+  "date": "2026-12-08",
+  "requested_date": "2026-12-09",
+  "direction": "gainers",
+  "count": 3,
+  "stocks": [
+    {
+      "close": 680.15,
+      "symbol": "AURIONPRO",
+      "high": 680.15,
+      "pct_change": 20.0,
+      "low": 572.2,
+      "prev_close": 566.8,
+      "volume": 11769287
+    },
+    {
+      "close": 245.41,
+      "symbol": "ENNATURE",
+      "high": 245.41,
+      "pct_change": 20.0,
+      "low": 213.0,
+      "prev_close": 204.51,
+      "volume": 621830
+    },
+    {
+      "close": 193.81,
+      "symbol": "QUICKHEAL",
+      "high": 193.81,
+      "pct_change": 20.0,
+      "low": 157.71,
+      "prev_close": 161.51,
+      "volume": 32492507
+    }
+  ]
+}
