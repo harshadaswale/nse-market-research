@@ -50,3 +50,5 @@ select = ["E", "F", "I", "UP", "B", "SIM"]
 python_version = "3.11"
 strict = true
 mypy_path = "src"
+[tool.poetry]
+packages = [{ include = "nse_platform", from = "src" }]
